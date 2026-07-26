@@ -1,0 +1,106 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(dashboard.png);
+}
+
+nav{
+    display: flex;
+    background-color: blue;
+      align-items: center;
+    justify-content: center;
+     padding: 30px;
+    
+     margin-top: 10px;
+     margin-left: 5px;
+      margin-right: 5px;
+
+}
+
+nav img{
+    height: 60px; 
+}
+
+nav h1{
+   font-size: xx-large;
+   font-style:oblique;
+}
+
+div h1{
+    align-items: center;
+    justify-content: center;
+}
+.input-box{
+    position: relative;
+    margin: 15px 0;
+}
+
+.input-box input{
+  /*   width: 100%; */
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.password-box{
+    position: relative;
+}
+
+.password-box input{
+    /* width: 100%; */
+    padding: 12px 40px 12px 12px;
+    box-sizing: border-box;
+     border: 1px solid #ccc;
+}
+
+.password-box span{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 20px;
+    user-select: none;
+}
+button{
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    padding: 10px;
+    margin: 10px;
+    
+
+}
+button:hover{
+    background-color: rgb(121, 98, 98);
+}
+
+body{
+    min-height: 100vh;
+    background: #f2f2f2;
+}
+
+#Login{
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 100px); /* Navbar ki height minus */
+}
+
